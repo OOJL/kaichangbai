@@ -1,0 +1,137 @@
+/* Namespaced, no changes to SillyTavern's global theme. */
+.oojl-greeting-browser-launch {
+    box-sizing: border-box;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    min-height: 32px;
+    margin: 6px 0 10px;
+    padding: 6px 12px;
+    border: 1px solid var(--SmartThemeBorderColor, #52616d);
+    border-radius: 8px;
+    background: var(--SmartThemeBlurTintColor, #263746);
+    color: var(--SmartThemeBodyColor, #eee);
+    font: inherit;
+    font-size: .85em;
+    font-weight: 600;
+    cursor: pointer;
+}
+.oojl-greeting-browser-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 30000;
+    display: grid;
+    place-items: center;
+    padding: 18px;
+    box-sizing: border-box;
+    background: rgba(10, 14, 19, .72);
+    font-family: inherit;
+}
+.oojl-greeting-browser-dialog {
+    --gb-ink: #f1f5f9;
+    --gb-muted: #a5b6c7;
+    --gb-line: #34475b;
+    --gb-accent: #65d7cc;
+    display: flex;
+    flex-direction: column;
+    width: min(100%, 920px);
+    height: min(88vh, 820px);
+    height: min(88dvh, 820px);
+    min-height: 0;
+    overflow: hidden;
+    box-sizing: border-box;
+    background: #14202c;
+    color: var(--gb-ink);
+    border: 1px solid var(--gb-line);
+    border-radius: 16px;
+    box-shadow: 0 24px 80px #0008;
+    font-size: 14px;
+    text-align: left;
+    line-height: 1.5;
+}
+.oojl-greeting-browser-dialog * { box-sizing: border-box; }
+.oojl-greeting-browser-dialog button,
+.oojl-greeting-browser-dialog input,
+.oojl-greeting-browser-dialog select {
+    font: inherit;
+    color: var(--gb-ink);
+    background: #1c2b3a;
+    border: 1px solid var(--gb-line);
+    border-radius: 8px;
+    min-height: 36px;
+    padding: 6px 12px;
+    margin: 0;
+    text-align: left;
+}
+.oojl-greeting-browser-dialog button { cursor: pointer; text-align: center; user-select: none; }
+.oojl-greeting-browser-dialog button:disabled { opacity: .48; cursor: default; }
+.oojl-greeting-browser-dialog button:not(:disabled):hover { border-color: var(--gb-accent); }
+.oojl-greeting-browser-dialog :focus-visible { outline: 2px solid var(--gb-accent); outline-offset: 2px; }
+.oojl-greeting-browser-header, .oojl-greeting-browser-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 16px 20px;
+    flex-shrink: 0;
+}
+.oojl-greeting-browser-header h2 { margin: 0; font: inherit; font-size: 21px; font-weight: 750; }
+.oojl-greeting-browser-subtitle, .oojl-greeting-browser-footer, .oojl-greeting-browser-status { color: var(--gb-muted); font-size: 12px; }
+.oojl-greeting-browser-dialog button.oojl-greeting-browser-close { font-size: 23px; min-width: 40px; line-height: 1; }
+.oojl-greeting-browser-controls { display: flex; flex-wrap: wrap; gap: 9px; padding: 0 20px 10px; flex-shrink: 0; }
+.oojl-greeting-browser-dialog .oojl-greeting-browser-search { flex: 1 1 260px; min-width: 0; width: auto; }
+.oojl-greeting-browser-tools { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.oojl-greeting-browser-tools button.is-on { color: var(--gb-accent); border-color: var(--gb-accent); }
+.oojl-greeting-browser-checkbox { display: flex; gap: 6px; align-items: center; white-space: nowrap; }
+.oojl-greeting-browser-dialog .oojl-greeting-browser-checkbox input { min-height: auto; width: 16px; height: 16px; accent-color: var(--gb-accent); }
+.oojl-greeting-browser-status { padding: 0 20px 10px; border-bottom: 1px solid var(--gb-line); flex-shrink: 0; }
+.oojl-greeting-browser-list {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    align-items: start;
+    gap: 12px;
+    padding: 14px 20px;
+}
+.oojl-greeting-browser-card {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-width: 0;
+    border: 1px solid var(--gb-line);
+    border-radius: 12px;
+    background: #1b2b3a;
+    padding: 13px;
+}
+.oojl-greeting-browser-card.is-active { border-color: var(--gb-accent); background: #1a343e; }
+.oojl-greeting-browser-card-top, .oojl-greeting-browser-actions { display: flex; align-items: center; justify-content: space-between; gap: 9px; }
+.oojl-greeting-browser-labels { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; min-width: 0; }
+.oojl-greeting-browser-number { color: var(--gb-accent); font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+.oojl-greeting-browser-chip { border-radius: 5px; background: #2b4155; padding: 2px 5px; font-size: 11px; }
+.oojl-greeting-browser-chip.active { color: #b5fff3; background: #285c5b; }
+.oojl-greeting-browser-dialog .oojl-greeting-browser-star { min-height: 28px; padding: 0 8px; font-size: 19px; line-height: 1; border: none; background: transparent; }
+.oojl-greeting-browser-star[aria-pressed="true"] { color: #f6d17b; }
+.oojl-greeting-browser-card h3 { font: inherit; font-weight: 650; font-size: 15px; margin: 0; overflow-wrap: anywhere; }
+.oojl-greeting-browser-text { color: #d0dce8; white-space: pre-wrap; overflow-wrap: anywhere; }
+.oojl-greeting-browser-actions { justify-content: flex-end; flex-wrap: wrap; margin-top: 2px; }
+.oojl-greeting-browser-dialog button.oojl-greeting-browser-primary { background: #235c58; border-color: #4ea99d; color: #effffb; font-weight: 600; }
+.oojl-greeting-browser-footer { border-top: 1px solid var(--gb-line); padding-top: 10px; padding-bottom: 10px; }
+.oojl-greeting-browser-empty { padding: 20px 0; grid-column: 1 / -1; color: var(--gb-muted); text-align: center; }
+.oojl-greeting-browser-dialog [hidden] { display: none !important; }
+@media (max-width: 700px) {
+    .oojl-greeting-browser-overlay { padding: 7px; }
+    .oojl-greeting-browser-dialog { width: 100%; height: 94vh; height: 94dvh; border-radius: 12px; }
+    .oojl-greeting-browser-header, .oojl-greeting-browser-footer { padding: 12px; gap: 8px; }
+    .oojl-greeting-browser-controls { padding: 0 12px 9px; }
+    .oojl-greeting-browser-status { padding: 0 12px 9px; }
+    .oojl-greeting-browser-list { grid-template-columns: minmax(0, 1fr); padding: 10px 12px; }
+    .oojl-greeting-browser-dialog button { min-height: 40px; }
+    .oojl-greeting-browser-dialog input[type="search"] { font-size: 16px; }
+}
+@media (prefers-reduced-motion: reduce) {
+    .oojl-greeting-browser-dialog * { scroll-behavior: auto !important; }
+}
